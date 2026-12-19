@@ -1,4 +1,4 @@
-# agentic-rag-project
+# AskMyDocs
 
 Upload a document, then ask questions about it. The app finds the passages that best match the question and has an LLM answer from those passages only. It says "I don't know" when they don't cover the question.
 
