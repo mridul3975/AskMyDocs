@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+python-jose[cryptography]
+passlib
+python-multipart
+email-validator
+psycopg[binary]
+PyPDF2
+python-docx
+striprtf
